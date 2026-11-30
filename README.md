@@ -12,6 +12,13 @@ Appli photo hors-ligne : on prend la photo, on la pointe sur le plan (position +
 - **Toulon (TLN)** : plans `releve-acc/plans/TLN/` (RDC · quais, sous-sols, R+1, R+2), tirés directement des DWG des bâtiments 014, 015, 020, 035 et 037 avec `outils/dwg/`. Les sous-sols sont recalés sous le RDC. Zones par niveau d'après l'extraction A7M (bâtiments, locaux, quais).
 - **Paris-Austerlitz (PAZ)** : plans `releve-acc/plans/N00…N03.jpg`.
 
+## Entretien ACC (`entretien/`)
+Mémo d'entretien de visite, séparé du relevé photo (page et données à part, mêmes mots de passe). Les 155 questions de `Questions_visite_gares.xlsx`, sur téléphone :
+- recherche par mot-clé (accents, pluriels et quelques synonymes : clim, pluie, toit…) ;
+- filtres par aléa, par moment (« En salle » : historique et gestion ; « En visite » : par espace) et « À répondre » / « À approfondir » ;
+- réponse en un appui (Oui / Non / Ne sait pas, choix), précision libre, étoile ;
+- exports : synthèse HTML par aléa, tableau CSV, fichier de fusion pour rassembler les réponses de plusieurs téléphones.
+
 ## Accès
 Prénom + mot de passe. Un mot de passe ouvre toutes les gares, un autre ouvre Toulon seulement (Austerlitz reste grisée, un appui redemande son mot de passe). Seules les empreintes SHA-256 sont dans le code : barrière légère, pas une vraie sécurité. Les mots de passe se transmettent hors dépôt.
 
